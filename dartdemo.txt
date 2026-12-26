@@ -1,0 +1,40 @@
+void main() {
+//datatype variable name=value;
+  print("hello world");
+  int num1=10;
+
+  double num2=19.94; 
+  
+  num firstNumber=12.45;  
+  
+  String fullName="manasa";
+  
+  var text=32;
+  
+  bool isMarried=false;
+  
+    print(num1);
+    print(num2);
+    print(firstNumber);
+    print(fullName);
+    print(text);
+    print(isMarried);
+
+  int age=10;
+  age=11;
+  print(age);
+  age=34;
+  print(age);
+  
+  const pi=3.14;
+  print(pi);
+
+  int a=10;
+  int b=20;
+  int c;
+  c=a;
+  a=b;
+  b=c;
+  print(a);
+  print(b);
+}
